@@ -1,0 +1,65 @@
+13:59:32 [node=1 port=5001] state file not found, starting from empty state
+13:59:32 [node=1 port=5001] starting Bully election (startup)
+13:59:32 [node=1 port=5001] starting HTTP server at 127.0.0.1:5001 with N=3, Nw=2, Nr=213:59:32 [node=1 port=5001] leader updated from None to 1 (won election (no higher-id reply))
+
+13:59:32 [node=1 port=5001] acting as leader * Serving Flask app 'server'
+
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [03/Apr/2026 13:59:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:32] "GET /internal/summary HTTP/1.1" 200 -
+13:59:32 [node=1 port=5001] leader updated from 1 to 2 (coordinator announcement)
+127.0.0.1 - - [03/Apr/2026 13:59:32] "POST /internal/coordinator HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:33] "GET /internal/summary HTTP/1.1" 200 -
+13:59:33 [node=1 port=5001] leader updated from 2 to 3 (coordinator announcement)
+127.0.0.1 - - [03/Apr/2026 13:59:33] "POST /internal/coordinator HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:33] "POST /internal/prepare HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:33] "POST /internal/commit HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:33] "POST /add_update HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:33] "GET /internal/value?key=fwd_key HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:38] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:38] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:38] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:38] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:39] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:39] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:39] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:39] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:40] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:40] "GET /status HTTP/1.1" 200 -
+13:59:40 [node=1 port=5001] leader appears unresponsive
+13:59:40 [node=1 port=5001] starting Bully election (leader timeout)
+127.0.0.1 - - [03/Apr/2026 13:59:40] "GET /internal/summary HTTP/1.1" 200 -
+13:59:40 [node=1 port=5001] leader updated from 3 to 2 (coordinator announcement)
+127.0.0.1 - - [03/Apr/2026 13:59:40] "POST /internal/coordinator HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:40] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:40] "POST /internal/prepare HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:40] "POST /internal/commit HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:40] "GET /read?key=k1 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:40] "GET /internal/value?key=k1 HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:45] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:45] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:45] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:46] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:46] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:46] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:46] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:46] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:47] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:47] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:47] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:47] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:48] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:48] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:48] "GET /status HTTP/1.1" 200 -
+13:59:48 [node=1 port=5001] leader appears unresponsive
+13:59:48 [node=1 port=5001] starting Bully election (leader timeout)
+13:59:48 [node=1 port=5001] leader updated from 2 to 1 (won election (no higher-id reply))
+13:59:48 [node=1 port=5001] acting as leader
+127.0.0.1 - - [03/Apr/2026 13:59:48] "GET /status HTTP/1.1" 200 -
+13:59:48 [node=1 port=5001] write denied for key=k_no_quorum: quorum not reached (votes=1, required=2)
+127.0.0.1 - - [03/Apr/2026 13:59:48] "[35m[1mPOST /add_update HTTP/1.1[0m" 503 -
+127.0.0.1 - - [03/Apr/2026 13:59:48] "GET /state HTTP/1.1" 200 -

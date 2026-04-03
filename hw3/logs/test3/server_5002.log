@@ -1,0 +1,62 @@
+14:00:20 [node=2 port=5002] state file not found, starting from empty state
+14:00:20 [node=2 port=5002] starting Bully election (startup)
+14:00:20 [node=2 port=5002] starting HTTP server at 127.0.0.1:5002 with N=3, Nw=2, Nr=2
+ * Serving Flask app 'server'
+ * Debug mode: off
+14:00:20 [node=2 port=5002] leader updated from None to 2 (won election (no higher-id reply))
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5002
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [03/Apr/2026 14:00:20] "GET /internal/summary HTTP/1.1" 200 -
+14:00:20 [node=2 port=5002] acting as leader
+127.0.0.1 - - [03/Apr/2026 14:00:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:20] "GET /internal/summary HTTP/1.1" 200 -
+14:00:20 [node=2 port=5002] leader updated from 2 to 3 (coordinator announcement)
+127.0.0.1 - - [03/Apr/2026 14:00:20] "POST /internal/coordinator HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:20] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:20] "POST /internal/prepare HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:20] "POST /internal/commit HTTP/1.1" 200 -
+14:00:27 [node=2 port=5002] loaded persisted state (commit_seq=1, keys=1, vc={'3': 1})
+14:00:27 [node=2 port=5002] starting Bully election (startup)
+14:00:27 [node=2 port=5002] starting HTTP server at 127.0.0.1:5002 with N=3, Nw=2, Nr=2
+ * Serving Flask app 'server'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5002
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [03/Apr/2026 14:00:27] "GET /internal/summary HTTP/1.1" 200 -
+14:00:27 [node=2 port=5002] leader updated from None to 3 (coordinator announcement)
+14:00:27 [node=2 port=5002] restore copied 1 entries from leader (seq 1->2)
+127.0.0.1 - - [03/Apr/2026 14:00:27] "POST /internal/coordinator HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:27] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:27] "GET /state HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:27] "GET /state HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:27] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:27] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /status HTTP/1.1" 200 -
+14:00:34 [node=2 port=5002] starting Bully election (received election from lower-id node 1)127.0.0.1 - - [03/Apr/2026 14:00:34] "POST /internal/election HTTP/1.1" 200 -
+
+14:00:34 [node=2 port=5002] leader updated from 3 to 2 (won election (no higher-id reply))
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /internal/summary HTTP/1.1" 200 -
+14:00:34 [node=2 port=5002] acting as leader
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /status HTTP/1.1" 200 -
+14:00:34 [node=2 port=5002] committed key=p1 value=after_leader_crash seq=3 with votes=2, commit_acks=2, vc={'3': 2, '2': 1}
+127.0.0.1 - - [03/Apr/2026 14:00:34] "POST /add_update HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:35] "GET /internal/summary HTTP/1.1" 200 -
+14:00:35 [node=2 port=5002] leader updated from 2 to 3 (coordinator announcement)
+127.0.0.1 - - [03/Apr/2026 14:00:35] "POST /internal/coordinator HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:35] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:35] "GET /status HTTP/1.1" 200 -

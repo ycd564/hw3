@@ -1,0 +1,28 @@
+{
+  "commit_log": [
+    {
+      "key": "fwd_key",
+      "leader_id": 3,
+      "seq": 1,
+      "timestamp": 1775224773.3265066,
+      "value": "fwd_value",
+      "vector_clock": {
+        "3": 1
+      }
+    }
+  ],
+  "commit_seq": 1,
+  "store": {
+    "fwd_key": {
+      "leader_id": 3,
+      "seq": 1,
+      "value": "fwd_value",
+      "vector_clock": {
+        "3": 1
+      }
+    }
+  },
+  "vector_clock": {
+    "3": 1
+  }
+}

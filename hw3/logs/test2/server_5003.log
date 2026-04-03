@@ -1,0 +1,63 @@
+13:59:54 [node=3 port=5003] state file not found, starting from empty state
+13:59:54 [node=3 port=5003] starting Bully election (startup)
+13:59:54 [node=3 port=5003] starting HTTP server at 127.0.0.1:5003 with N=3, Nw=2, Nr=2
+13:59:54 [node=3 port=5003] leader updated from None to 3 (won election (no higher-id reply))
+ * Serving Flask app 'server'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5003
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [03/Apr/2026 13:59:54] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:54] "GET /internal/summary HTTP/1.1" 200 -
+13:59:54 [node=3 port=5003] acting as leader
+127.0.0.1 - - [03/Apr/2026 13:59:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:54] "GET /status HTTP/1.1" 200 -
+13:59:54 [node=3 port=5003] committed key=rkey value=v1 seq=1 with votes=3, commit_acks=3, vc={'3': 1}
+127.0.0.1 - - [03/Apr/2026 13:59:54] "POST /add_update HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:55] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:55] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:56] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:56] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:56] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:56] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:57] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:57] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:58] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:58] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:58] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:58] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:59] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 13:59:59] "GET /internal/ping HTTP/1.1" 200 -
+14:00:02 [node=3 port=5003] loaded persisted state (commit_seq=1, keys=1, vc={'3': 1})
+14:00:02 [node=3 port=5003] starting Bully election (startup)
+14:00:02 [node=3 port=5003] starting HTTP server at 127.0.0.1:5003 with N=3, Nw=2, Nr=2
+14:00:02 [node=3 port=5003] leader updated from None to 3 (won election (no higher-id reply))
+ * Serving Flask app 'server'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5003
+[33mPress CTRL+C to quit[0m
+14:00:02 [node=3 port=5003] leader catch-up complete by copying node 1 state (commit_seq=2, vc={'2': 1, '3': 1})
+127.0.0.1 - - [03/Apr/2026 14:00:02] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:02] "GET /internal/summary HTTP/1.1" 200 -
+14:00:02 [node=3 port=5003] acting as leader
+127.0.0.1 - - [03/Apr/2026 14:00:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:02] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:03] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:03] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:04] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:04] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:04] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:04] "GET /read?key=rkey HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:04] "GET /state HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:04] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:05] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:05] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:06] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:06] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:06] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:07] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:08] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:08] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:09] "GET /internal/ping HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:10] "GET /internal/summary HTTP/1.1" 200 -

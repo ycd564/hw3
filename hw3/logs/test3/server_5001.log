@@ -1,0 +1,57 @@
+14:00:19 [node=1 port=5001] state file not found, starting from empty state
+14:00:19 [node=1 port=5001] starting Bully election (startup)
+14:00:19 [node=1 port=5001] starting HTTP server at 127.0.0.1:5001 with N=3, Nw=2, Nr=2
+ * Serving Flask app 'server'
+14:00:19 [node=1 port=5001] leader updated from None to 1 (won election (no higher-id reply))
+ * Debug mode: off
+14:00:19 [node=1 port=5001] acting as leader
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [03/Apr/2026 14:00:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:20] "GET /internal/summary HTTP/1.1" 200 -
+14:00:20 [node=1 port=5001] leader updated from 1 to 2 (coordinator announcement)
+127.0.0.1 - - [03/Apr/2026 14:00:20] "POST /internal/coordinator HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:20] "GET /internal/summary HTTP/1.1" 200 -
+14:00:20 [node=1 port=5001] leader updated from 2 to 3 (coordinator announcement)
+127.0.0.1 - - [03/Apr/2026 14:00:20] "POST /internal/coordinator HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:20] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:20] "POST /internal/prepare HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:20] "POST /internal/commit HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:20] "POST /add_update HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:26] "POST /internal/prepare HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:26] "POST /internal/commit HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:26] "POST /add_update HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:26] "GET /state HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:27] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:27] "POST /internal/coordinator HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:27] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:27] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:27] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /status HTTP/1.1" 200 -
+14:00:34 [node=1 port=5001] leader appears unresponsive
+14:00:34 [node=1 port=5001] starting Bully election (leader timeout)
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /internal/summary HTTP/1.1" 200 -
+14:00:34 [node=1 port=5001] leader updated from 3 to 2 (coordinator announcement)
+127.0.0.1 - - [03/Apr/2026 14:00:34] "POST /internal/coordinator HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:34] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:34] "POST /internal/prepare HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:34] "POST /internal/commit HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:35] "GET /internal/summary HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:35] "GET /internal/snapshot HTTP/1.1" 200 -
+14:00:35 [node=1 port=5001] leader updated from 2 to 3 (coordinator announcement)
+127.0.0.1 - - [03/Apr/2026 14:00:35] "POST /internal/coordinator HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:35] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [03/Apr/2026 14:00:35] "GET /status HTTP/1.1" 200 -
